@@ -1,0 +1,307 @@
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: false
+  label: Hosted service · you call their endpoint
+  confidence: medium
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+specificationVersion: '0.23'
+accessModel:
+  pricing: free
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Free
+  confidence: medium
+  source:
+  - plans
+  generated: '2026-07-22'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
+name: Amazon EKS
+description: Amazon Elastic Kubernetes Service (Amazon EKS) is a managed Kubernetes service that makes it easy to run Kubernetes
+  on AWS without needing to install, operate, and maintain your own Kubernetes control plane or nodes. Amazon EKS runs upstream
+  Kubernetes and is certified Kubernetes conformant, so you can use existing tools and plugins from partners and the Kubernetes
+  community.
+url: https://aws.amazon.com/eks/
+baseURL: https://eks.amazonaws.com
+humanURL: https://aws.amazon.com/eks/
+tags:
+- Amazon Web Services
+- Container Orchestration
+- Containers
+- EKS
+- Kubernetes
+tags_raw:
+- AWS
+- Container Orchestration
+- Containers
+- EKS
+- Kubernetes
+properties:
+- type: Documentation
+  url: https://docs.aws.amazon.com/eks/latest/APIReference/
+- type: OpenAPI
+  url: openapi/amazon-eks-openapi.yml
+- type: OpenAPI
+  url: https://api.apis.guru/v2/specs/amazonaws.com/eks/2017-11-01/openapi.yaml
+- type: JSONSchema
+  url: json-schema/amazon-eks-cluster-schema.json
+- type: JSONLD
+  url: json-ld/amazon-eks-context.jsonld
+- type: Pricing
+  url: https://aws.amazon.com/eks/pricing/
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html
+- type: FAQ
+  url: https://aws.amazon.com/eks/faqs/
+- type: UserGuide
+  url: https://docs.aws.amazon.com/eks/latest/userguide/
+- type: APIReference
+  url: https://docs.aws.amazon.com/eks/latest/APIReference/
+- type: CLIReference
+  url: https://docs.aws.amazon.com/cli/latest/reference/eks/
+- type: Security
+  url: https://docs.aws.amazon.com/eks/latest/userguide/security.html
+common:
+- type: Plans
+  url: plans/amazon-eks-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/amazon-eks-rate-limits.yml
+- type: FinOps
+  url: finops/amazon-eks-finops.yml
+- type: CapabilityMap
+  url: capabilities/amazon-eks-capability-edges.yml
+  name: Amazon EKS Business Capability Map
+- type: AgenticAccess
+  url: agentic-access/amazon-eks-agentic-access.yml
+- type: TrustCenter
+  url: security/amazon-eks-trust-center.yml
+- type: VulnerabilityDisclosure
+  url: security/amazon-eks-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/amazon-eks-domain-security.yml
+- type: Portal
+  url: https://aws.amazon.com/
+- type: DeveloperPortal
+  url: https://aws.amazon.com/eks/
+- type: Documentation
+  url: https://docs.aws.amazon.com/
+- type: Terms
+  url: https://aws.amazon.com/service-terms/
+- type: Privacy
+  url: https://aws.amazon.com/privacy/
+- type: Support
+  url: https://aws.amazon.com/support/
+- type: Blog
+  url: https://aws.amazon.com/blogs/containers/
+- type: GitHub
+  url: https://github.com/aws
+- type: Console
+  url: https://console.aws.amazon.com/eks/
+- type: Signup
+  url: https://portal.aws.amazon.com/billing/signup
+- type: Login
+  url: https://signin.aws.amazon.com/
+- type: StatusPage
+  url: https://health.aws.amazon.com/health/status
+- type: KnowledgeCenter
+  url: https://repost.aws/knowledge-center
+- type: YouTube
+  url: https://www.youtube.com/user/AmazonWebServices
+- type: StackOverflow
+  url: https://stackoverflow.com/questions/tagged/amazon-eks
+- type: Contact
+  url: https://aws.amazon.com/contact-us/
+- type: Security
+  url: https://aws.amazon.com/security/
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: Features
+  data:
+  - name: Managed Control Plane
+    description: AWS manages the Kubernetes control plane across multiple Availability Zones with automatic upgrades.
+  - name: EKS Auto Mode
+    description: Automates cluster infrastructure management for compute, storage, and networking with machine learning optimization.
+  - name: EKS Hybrid Nodes
+    description: Connect on-premises and edge infrastructure to EKS clusters for unified management.
+  - name: Fargate Integration
+    description: Run Kubernetes pods on serverless compute without managing EC2 node groups.
+  - name: Managed Node Groups
+    description: Automate provisioning and lifecycle management of EC2 nodes for Kubernetes clusters.
+  - name: EKS Anywhere
+    description: Deploy and manage Kubernetes clusters on customer-managed infrastructure including on-premises.
+  - name: Add-Ons Management
+    description: Manage operational software add-ons like VPC CNI, CoreDNS, and kube-proxy through EKS.
+- type: UseCases
+  data:
+  - name: Generative AI Applications
+    description: Scale production-grade AI deployments with GPU nodes for distributed training and inference.
+  - name: Microservices Architecture
+    description: Deploy and manage containerized microservices with Kubernetes-native service discovery and scaling.
+  - name: Internal Developer Platforms
+    description: Standardized Kubernetes environments combining open source with AWS managed services.
+  - name: Hybrid Cloud Applications
+    description: Unified Kubernetes management across AWS cloud and on-premises infrastructure.
+  - name: Data Processing Platforms
+    description: Scalable batch processing and streaming data workloads using Spark, Flink, or Ray.
+- type: Integrations
+  data:
+  - name: Amazon ECR
+    description: Pull container images from ECR for Kubernetes workloads with native IAM authentication.
+  - name: AWS Load Balancer Controller
+    description: Manage Application and Network Load Balancers for Kubernetes Ingress resources.
+  - name: Amazon EFS CSI Driver
+    description: Mount EFS file systems as Kubernetes persistent volumes for stateful applications.
+  - name: AWS IAM Roles for Service Accounts
+    description: Grant Kubernetes pods fine-grained IAM permissions using OIDC-based service account annotations.
+  - name: Amazon CloudWatch Container Insights
+    description: Collect and analyze metrics, logs, and traces from EKS clusters and workloads.
+- type: SpectralRules
+  url: rules/amazon-eks-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-eks-vocabulary.yaml
+- type: Integrations
+  url: https://aws.amazon.com/marketplace
+maintainer:
+  name: Kin Lane
+modified: '2026-05-19'
+apis:
+- aid: amazon-eks:amazon-eks-clusters-api
+  name: Amazon EKS Clusters API
+  description: Operations for managing EKS clusters
+  tags:
+  - Cluster
+  tags_raw:
+  - Clusters
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-clusters-api-openapi.yml
+- aid: amazon-eks:amazon-eks-fargate-profiles-api
+  name: Amazon EKS Fargate Profiles API
+  description: Operations for managing EKS Fargate profiles
+  tags:
+  - Fargate Profiles
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-fargate-profiles-api-openapi.yml
+- aid: amazon-eks:amazon-eks-node-groups-api
+  name: Amazon EKS Node Groups API
+  description: Operations for managing EKS managed node groups
+  tags:
+  - Node Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-node-groups-api-openapi.yml
+- aid: amazon-eks:amazon-eks-add-ons-api
+  name: Amazon EKS Add Ons API
+  description: Operations for managing EKS add-ons
+  tags:
+  - Addons
+  tags_raw:
+  - Add Ons
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-add-ons-api-openapi.yml
+- aid: amazon-eks:amazon-eks-access-entries-api
+  name: Amazon EKS Eks Access Entries API
+  description: The Eks Access Entries API from Amazon EKS — 2 operation(s) for eks access entries.
+  tags:
+  - Eks Access Entries
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-access-entries-api-openapi.yml
+- aid: amazon-eks:amazon-eks-access-policies-api
+  name: Amazon EKS Eks Access Policies API
+  description: The Eks Access Policies API from Amazon EKS — 3 operation(s) for eks access policies.
+  tags:
+  - Eks Access Policies
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-access-policies-api-openapi.yml
+- aid: amazon-eks:amazon-eks-capabilities-api
+  name: Amazon EKS Eks Capabilities API
+  description: The Eks Capabilities API from Amazon EKS — 2 operation(s) for eks capabilities.
+  tags:
+  - Eks Capabilities
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-capabilities-api-openapi.yml
+- aid: amazon-eks:amazon-eks-certificate-authorities-api
+  name: Amazon EKS Eks Certificate Authorities API
+  description: >-
+    The Eks Certificate Authorities API from Amazon EKS — 2 operation(s) for eks certificate authorities.
+  tags:
+  - Eks Certificate Authorities
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-certificate-authorities-api-openapi.yml
+- aid: amazon-eks:amazon-eks-eks-anywhere-subscriptions-api
+  name: Amazon EKS Eks Eks Anywhere Subscriptions API
+  description: >-
+    The Eks Eks Anywhere Subscriptions API from Amazon EKS — 2 operation(s) for eks eks anywhere subscriptions.
+  tags:
+  - Eks Eks Anywhere Subscriptions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-eks-anywhere-subscriptions-api-openapi.yml
+- aid: amazon-eks:amazon-eks-identity-provider-configs-api
+  name: Amazon EKS Eks Identity Provider Configs API
+  description: >-
+    The Eks Identity Provider Configs API from Amazon EKS — 4 operation(s) for eks identity provider configs.
+  tags:
+  - Eks Identity Provider Configs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-identity-provider-configs-api-openapi.yml
+- aid: amazon-eks:amazon-eks-operations-api
+  name: Amazon EKS Eks Operations API
+  description: The Eks Operations API from Amazon EKS — 13 operation(s) for eks operations.
+  tags:
+  - Eks Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-operations-api-openapi.yml
+- aid: amazon-eks:amazon-eks-pod-identity-associations-api
+  name: Amazon EKS Eks Pod Identity Associations API
+  description: >-
+    The Eks Pod Identity Associations API from Amazon EKS — 2 operation(s) for eks pod identity associations.
+  tags:
+  - Eks Pod Identity Associations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-pod-identity-associations-api-openapi.yml
+- aid: amazon-eks:amazon-eks-tags-api
+  name: Amazon EKS Eks Tags API
+  description: The Eks Tags API from Amazon EKS — 1 operation(s) for eks tags.
+  tags:
+  - Eks Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-tags-api-openapi.yml
+- aid: amazon-eks:amazon-eks-updates-api
+  name: Amazon EKS Eks Updates API
+  description: The Eks Updates API from Amazon EKS — 2 operation(s) for eks updates.
+  tags:
+  - Eks Updates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-eks-updates-api-openapi.yml
+integrations:
+- name: Sign in
+- name: Agent Mode
+- name: Why AWS Marketplace?
+- name: Get started in AWS Marketplace
+- name: Industry
+- name: Resources
+- name: Become a Channel Partner
+- name: Sell in AWS Marketplace
+- name: Manage Your Account
+x-parent: amazon-web-services
+x-relationship: product
