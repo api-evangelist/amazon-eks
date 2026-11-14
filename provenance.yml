@@ -5,9 +5,27 @@ artifacts:
   agentic-access/amazon-eks-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-eks-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
+  authentication/amazon-eks-authentication.yml:
+    method: derived
+    evidence: declared in the artifact
   capabilities/amazon-eks-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-eks-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-eks-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-eks-addons-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -38,6 +56,30 @@ artifacts:
   collections/amazon-eks.postman_collection.json:
     method: derived
     evidence: openapi/amazon-eks
+  compliance/amazon-eks-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-eks-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-eks-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-license/amazon-eks-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-eks-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-eks-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-eks-common-errors.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-eks-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-eks-cluster-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -131,6 +173,9 @@ artifacts:
   finops/amazon-eks-finops.yml:
     method: derived
     evidence: declared in the artifact
+  hosts/amazon-eks-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -140,7 +185,256 @@ artifacts:
   json-ld/amazon-eks-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-eks-associate-access-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-associate-identity-provider-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-associate-identity-provider-config-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-eks-cluster-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-access-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-addon-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-capability-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-certificate-authority-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-certificate-authority-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-cluster-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-eks-anywhere-subscription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-fargate-profile-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-fargate-profile-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-nodegroup-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-nodegroup-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-create-pod-identity-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-access-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-capability-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-certificate-authority-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-eks-anywhere-subscription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-fargate-profile-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-nodegroup-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-delete-pod-identity-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-access-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-addon-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-addon-versions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-addon-versions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-capability-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-certificate-authority-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-cluster-versions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-eks-anywhere-subscription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-fargate-profile-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-identity-provider-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-nodegroup-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-pod-identity-association-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-update-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-describe-update-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-disassociate-access-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-disassociate-identity-provider-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-access-entries-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-access-entries-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-access-policies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-access-policies-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-addons-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-addons-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-associated-access-policies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-associated-access-policies-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-capabilities-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-capabilities-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-certificate-authorities-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-certificate-authorities-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-clusters-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-clusters-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-eks-anywhere-subscriptions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-eks-anywhere-subscriptions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-fargate-profiles-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-fargate-profiles-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-identity-provider-configs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-identity-provider-configs-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-insights-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-nodegroups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-nodegroups-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-pod-identity-associations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-pod-identity-associations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-updates-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-list-updates-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-tag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-untag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-access-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-addon-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-capability-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-cluster-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-cluster-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-eks-anywhere-subscription-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-nodegroup-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-nodegroup-version-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-eks-update-pod-identity-association-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/eks-openapi-addon-schema.json:
@@ -323,7 +617,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -392,10 +686,24 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-eks-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-eks-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-eks-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-eks-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-eks-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
+  mcp/amazon-eks-tool-crosswalk.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-eks-access-entries-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -412,8 +720,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-eks-clusters-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-eks-eks-anywhere-subscriptions-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -438,13 +746,25 @@ artifacts:
   openapi/amazon-eks-updates-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-eks-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-eks-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-eks-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  privacy/amazon-eks-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/amazon-eks-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-eks-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-eks-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-eks-spectral-rules.yml:
@@ -459,12 +779,47 @@ artifacts:
   security/amazon-eks-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-eks-create-cluster.md:
+    method: unknown
+    evidence: no authorship recorded
+  skills/amazon-eks-upgrade-cluster.md:
+    method: unknown
+    evidence: no authorship recorded
   sla/amazon-eks-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/eks-2017-11-01.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/eks/service/2017-11-01/eks-2017-11-01.json
+      (sha256 902db9b19c62, fetched 2026-11-11T21:09:21+00:00)
+  smithy/eks-auth-2023-11-26.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/eks-auth/service/2023-11-26/eks-auth-2023-11-26.json
+      (sha256 ce64c3712198, fetched 2026-11-11T21:09:22+00:00)
+  terms/amazon-eks-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-eks-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-eks-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-eks-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-eks-aws-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-eks-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-eks-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-eks-well-known.yml:
     method: unknown
     evidence: no authorship recorded

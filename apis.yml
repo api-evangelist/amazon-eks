@@ -18,18 +18,18 @@ accessModel:
   try_now: false
   public: false
   label: Paid
-  confidence: low
+  confidence: medium
   source:
   - plans
+  - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 name: Amazon EKS
-description: Amazon Elastic Kubernetes Service (Amazon EKS) is a managed Kubernetes service that makes it easy to run Kubernetes
-  on AWS without needing to install, operate, and maintain your own Kubernetes control plane or nodes. Amazon EKS runs upstream
-  Kubernetes and is certified Kubernetes conformant, so you can use existing tools and plugins from partners and the Kubernetes
-  community.
+description: Amazon Elastic Kubernetes Service (Amazon EKS) is a managed Kubernetes service that makes it easy to run Kubernetes on AWS without
+  needing to install, operate, and maintain your own Kubernetes control plane or nodes. Amazon EKS runs upstream Kubernetes and is certified Kubernetes
+  conformant, so you can use existing tools and plugins from partners and the Kubernetes community.
 url: https://aws.amazon.com/eks/
 baseURL: https://eks.amazonaws.com
 humanURL: https://aws.amazon.com/eks/
@@ -48,8 +48,6 @@ tags_raw:
 properties:
 - type: Documentation
   url: https://docs.aws.amazon.com/eks/latest/APIReference/
-- type: OpenAPI
-  url: openapi/amazon-eks-openapi.yml
 - type: OpenAPI
   url: https://api.apis.guru/v2/specs/amazonaws.com/eks/2017-11-01/openapi.yaml
 - type: JSONSchema
@@ -70,7 +68,66 @@ properties:
   url: https://docs.aws.amazon.com/cli/latest/reference/eks/
 - type: Security
   url: https://docs.aws.amazon.com/eks/latest/userguide/security.html
+modified: '2026-05-19'
 common:
+- type: LLMsTxt
+  url: llms/amazon-eks-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-eks-security.txt
+- type: Website
+  url: https://aws.amazon.com/eks/
+- type: Spectral
+  url: rules/amazon-eks-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-eks-rules.yml
+- type: Spectral
+  url: rules/amazon-eks-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-eks-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-eks-data-model.yml
+- type: CLI
+  url: cli/amazon-eks-cli.yml
+- type: ChangeLog
+  url: changelog/amazon-eks-changelog.yml
+- type: Idempotency
+  url: conventions/amazon-eks-conventions.yml
+- type: Conventions
+  url: conventions/amazon-eks-conventions.yml
+- type: Deprecation
+  url: https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html
+- type: Lifecycle
+  url: lifecycle/amazon-eks-lifecycle.yml
+- type: ErrorCatalog
+  url: errors/amazon-eks-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-eks-conformance.yml
+- type: ToolCrosswalk
+  url: mcp/amazon-eks-tool-crosswalk.yml
+- type: MCPServer
+  url: mcp/amazon-eks-mcp.yml
+- type: SecurityTxt
+  url: well-known/amazon-eks-repost-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-eks-aws-security.txt
+- type: WellKnown
+  url: well-known/amazon-eks-well-known.yml
+- type: Hosts
+  url: hosts/amazon-eks-hosts.yml
+- type: IntegrationEdges
+  url: integrations/amazon-eks-integration-edges.yml
+- type: Vendors
+  url: vendors/amazon-eks-vendors.yml
+- type: SDKs
+  url: packages/amazon-eks-packages.yml
+- type: Packages
+  url: packages/amazon-eks-packages.yml
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
+- type: Authentication
+  url: authentication/amazon-eks-authentication.yml
 - type: Plans
   url: plans/amazon-eks-plans-pricing.yml
 - type: RateLimits
@@ -170,9 +227,20 @@ common:
   url: vocabulary/amazon-eks-vocabulary.yaml
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-eks-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-eks-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-eks-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-eks-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-eks-ai-preferences.yml
+- type: DataLicense
+  url: data-license/amazon-eks-data-license.yml
 maintainer:
   name: Kin Lane
-modified: '2026-05-19'
 apis:
 - aid: amazon-eks:amazon-eks-clusters-api
   name: Amazon EKS Clusters API
@@ -184,6 +252,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-clusters-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-cluster-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-clusters-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-clusters-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-cluster-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-cluster-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-cluster-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-fargate-profiles-api
   name: Amazon EKS Fargate Profiles API
   description: Operations for managing EKS Fargate profiles
@@ -192,6 +275,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-fargate-profiles-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-fargate-profile-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-fargate-profiles-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-fargate-profiles-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-fargate-profile-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-fargate-profile-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-fargate-profile-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-node-groups-api
   name: Amazon EKS Node Groups API
   description: Operations for managing EKS managed node groups
@@ -200,6 +298,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-node-groups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-nodegroup-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-nodegroups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-nodegroups-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-nodegroup-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-nodegroup-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-nodegroup-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-add-ons-api
   name: Amazon EKS Add Ons API
   description: Operations for managing EKS add-ons
@@ -210,6 +323,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-add-ons-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-addon-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-addon-versions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-addons-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-addon-configuration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-addon-versions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-addons-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-access-entries-api
   name: Amazon EKS Eks Access Entries API
   description: The Eks Access Entries API from Amazon EKS — 2 operation(s) for eks access entries.
@@ -218,6 +346,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-access-entries-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-access-entry-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-access-entry-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-access-entries-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-access-entries-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-access-entry-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-access-entry-request-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-access-policies-api
   name: Amazon EKS Eks Access Policies API
   description: The Eks Access Policies API from Amazon EKS — 3 operation(s) for eks access policies.
@@ -226,6 +369,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-access-policies-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-associated-access-policies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-access-policies-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-associated-access-policies-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-access-policies-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-associate-access-policy-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-disassociate-access-policy-request-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-capabilities-api
   name: Amazon EKS Eks Capabilities API
   description: The Eks Capabilities API from Amazon EKS — 2 operation(s) for eks capabilities.
@@ -234,6 +392,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-capabilities-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-capability-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-capability-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-capabilities-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-capabilities-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-capability-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-capability-request-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-certificate-authorities-api
   name: Amazon EKS Eks Certificate Authorities API
   description: >-
@@ -243,6 +416,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-certificate-authorities-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-certificate-authorities-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-certificate-authorities-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-certificate-authority-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-certificate-authority-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-certificate-authority-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-certificate-authority-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-eks-anywhere-subscriptions-api
   name: Amazon EKS Eks Eks Anywhere Subscriptions API
   description: >-
@@ -252,6 +440,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-eks-anywhere-subscriptions-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-eks-anywhere-subscription-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-eks-anywhere-subscriptions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-eks-anywhere-subscriptions-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-eks-anywhere-subscription-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-eks-anywhere-subscription-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-eks-anywhere-subscription-request-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-identity-provider-configs-api
   name: Amazon EKS Eks Identity Provider Configs API
   description: >-
@@ -261,6 +464,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-identity-provider-configs-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-identity-provider-configs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-identity-provider-configs-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-associate-identity-provider-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-disassociate-identity-provider-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-identity-provider-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-associate-identity-provider-config-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-operations-api
   name: Amazon EKS Eks Operations API
   description: The Eks Operations API from Amazon EKS — 13 operation(s) for eks operations.
@@ -269,6 +487,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-addon-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-nodegroup-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-cluster-config-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-insights-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-cluster-versions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-nodegroup-config-request-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-pod-identity-associations-api
   name: Amazon EKS Eks Pod Identity Associations API
   description: >-
@@ -278,6 +511,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-pod-identity-associations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-create-pod-identity-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-pod-identity-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-pod-identity-associations-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-pod-identity-associations-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-pod-identity-association-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-delete-pod-identity-association-request-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-tags-api
   name: Amazon EKS Eks Tags API
   description: The Eks Tags API from Amazon EKS — 1 operation(s) for eks tags.
@@ -286,6 +534,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-tags-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-tag-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-untag-resource-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 - aid: amazon-eks:amazon-eks-updates-api
   name: Amazon EKS Eks Updates API
   description: The Eks Updates API from Amazon EKS — 2 operation(s) for eks updates.
@@ -294,6 +557,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-eks-updates-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-addon-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-updates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-update-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-list-updates-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-update-cluster-version-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-eks-describe-update-response-schema.json
+  humanURL: https://docs.aws.amazon.com/eks/latest/APIReference/Welcome.html
+  baseURL: https://eks.{region}.amazonaws.com
+  image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-eks.png
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -306,3 +584,8 @@ integrations:
 - name: Manage Your Account
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 11
+  pass: local-v6
